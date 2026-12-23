@@ -1,0 +1,18 @@
+[
+  {"question": "How many holidays do I get each year?", "source": "leave.md"},
+  {"question": "When do carried-over days off expire?", "source": "leave.md"},
+  {"question": "How long can new parents take off?", "source": "leave.md"},
+  {"question": "How soon must I submit a claim for reimbursement?", "source": "expenses.md"},
+  {"question": "What is the daily food allowance on a trip?", "source": "expenses.md"},
+  {"question": "Can I fly premium economy?", "source": "expenses.md"},
+  {"question": "I left my laptop on the train, what now?", "source": "security.md"},
+  {"question": "Can I put client records on a memory stick?", "source": "security.md"},
+  {"question": "Do I need 2FA?", "source": "security.md"},
+  {"question": "How often can I work from home?", "source": "remote_work.md"},
+  {"question": "Is there money for a home office chair?", "source": "remote_work.md"},
+  {"question": "Can I work while abroad?", "source": "remote_work.md"},
+  {"question": "What is the capital of France?", "source": null},
+  {"question": "How do I bake sourdough bread?", "source": null},
+  {"question": "Who won the 2022 World Cup?", "source": null},
+  {"question": "What is the company's share price?", "source": null}
+]

@@ -1,11 +1,5 @@
-langchain
-langchain-core
-langchain-community
-pypdf
-pymupdf
-sentence-transformers
 faiss-cpu
-chromadb
-langchain-groq
-python-dotenv
-typesense
+numpy
+pypdf
+requests
+sentence-transformers
